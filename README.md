@@ -1,6 +1,6 @@
 # symfony-dev-ds
 
-Version: 2.0.51
+Version: 2.0.52
 
 Design-system side of symfony-dev: the development menu entry reloading the demonstration data
 
