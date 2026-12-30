@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-dev-ds",
   "description": "Design-system side of symfony-dev: the development menu entry reloading the demonstration data",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "type": "library",
   "license": "MIT",
   "autoload": {
