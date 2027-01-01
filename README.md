@@ -1,6 +1,6 @@
 # symfony-dev-ds
 
-Version: 3.0.4
+Version: 3.0.5
 
 Design-system side of symfony-dev: the development menu entry reloading the demonstration data
 
